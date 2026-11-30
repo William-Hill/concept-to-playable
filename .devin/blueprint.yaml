@@ -12,10 +12,26 @@ initialize:
       chmod +x "$HOME/.local/bin/godot"
       rm /tmp/godot.zip
       echo 'export PATH="$HOME/.local/bin:$PATH"' >> "$ENVRC"
+  - name: Install the Godot Web export templates
+    run: |
+      curl -L --fail -o /tmp/godot-export-templates.tpz https://github.com/godotengine/godot/releases/download/4.7-stable/Godot_v4.7-stable_export_templates.tpz
+      rm -rf /tmp/godot-export-templates
+      mkdir -p /tmp/godot-export-templates
+      unzip -o /tmp/godot-export-templates.tpz 'templates/web_nothreads_*.zip' 'templates/version.txt' -d /tmp/godot-export-templates
+      mkdir -p "$HOME/.local/share/godot/export_templates/4.7.stable"
+      cp /tmp/godot-export-templates/templates/web_nothreads_*.zip "$HOME/.local/share/godot/export_templates/4.7.stable/"
+      cp /tmp/godot-export-templates/templates/version.txt "$HOME/.local/share/godot/export_templates/4.7.stable/"
+      rm -rf /tmp/godot-export-templates /tmp/godot-export-templates.tpz
+      grep -qx '4.7.stable' "$HOME/.local/share/godot/export_templates/4.7.stable/version.txt"
 
 maintenance:
   - name: Verify the Godot project
-    run: bash scripts/verify.sh
+    run: |
+      bash scripts/verify.sh
+      tmpdir="$(mktemp -d)"
+      godot --headless --path . --export-release Web "$tmpdir/index.html"
+      test -f "$tmpdir/index.html"
+      rm -rf "$tmpdir"
 
 knowledge:
   - name: verify
