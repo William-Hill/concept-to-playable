@@ -11,7 +11,7 @@
     "lumaUrl": "",
     "prepNote": "Install Godot 4.x, Blender, Node.js, uv, and local Devin.",
     "recordingNote": "Not recorded",
-    "repoNote": "Start here. Clone the repo and run the Godot smoke test.",
+    "repoNote": "Start here. Clone https://github.com/William-Hill/concept-to-playable.",
     "projectId": "concept-to-playable-starter",
     "promise": "In 90 minutes, design a character, put it in a scene, and make it move in a browser game.",
     "summary": "A game-development workshop that teaches local agent workflows, MCP tools, asset licensing, and web export.",
@@ -69,7 +69,6 @@
       "The Godot path passes a headless smoke test. GitHub publication is pending."
     ],
     "nextSteps": [
-      "Publish the repository",
       "Confirm current MCP tool versions",
       "Test web export on the event machines"
     ],
@@ -83,7 +82,7 @@
     "id": "concept-to-playable-starter",
     "title": "Concept to Playable starter",
     "status": "planned",
-    "repoUrl": "",
+    "repoUrl": "https://github.com/William-Hill/concept-to-playable",
     "starterBranch": "workshop-starter",
     "instructorBranch": "instructor-demo",
     "solutionBranch": "workshop-solution",
@@ -98,7 +97,6 @@
     "submissionSupport": "Web build, concept document, and credits list",
     "definitionOfDone": "Attendee shows a moving license-safe character in a browser build.",
     "missingInfo": [
-      "Public GitHub repo URL",
       "Web export test on clean machine"
     ]
   },

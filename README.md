@@ -20,6 +20,13 @@ The main path uses free tools. Tripo and Poly Pizza accounts are optional.
 
 ## Quick start
 
+Clone:
+
+```sh
+git clone https://github.com/William-Hill/concept-to-playable.git
+```
+
+
 ```sh
 godot --path .
 ```
