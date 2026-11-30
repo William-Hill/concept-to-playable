@@ -1,0 +1,29 @@
+initialize:
+  - name: Install Node.js 20
+    uses: github.com/actions/setup-node@v4
+    with:
+      node-version: "20"
+  - name: Install Godot 4.7 headless
+    run: |
+      mkdir -p "$HOME/.local/bin"
+      curl -L --fail -o /tmp/godot.zip https://github.com/godotengine/godot/releases/download/4.7-stable/Godot_v4.7-stable_linux.x86_64.zip
+      unzip -o /tmp/godot.zip -d /tmp
+      mv /tmp/Godot_v4.7-stable_linux.x86_64 "$HOME/.local/bin/godot"
+      chmod +x "$HOME/.local/bin/godot"
+      rm /tmp/godot.zip
+      echo 'export PATH="$HOME/.local/bin:$PATH"' >> "$ENVRC"
+
+maintenance:
+  - name: Verify the Godot project
+    run: bash scripts/verify.sh
+
+knowledge:
+  - name: verify
+    contents: |
+      bash scripts/verify.sh
+  - name: run
+    contents: |
+      godot --path .
+  - name: mcp-note
+    contents: |
+      Blender, Godot, and MCP servers run locally. Use local Devin Desktop or CLI for those tasks.
