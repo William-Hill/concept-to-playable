@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tune one mechanic</title>
+<style>
+body{font-family:ui-serif,Georgia,serif;max-width:760px;margin:48px auto;padding:0 24px;line-height:1.55;color:#1d232a}h1{font-size:2.4rem;line-height:1.1}code,pre{font-family:ui-monospace,SFMono-Regular,monospace;background:#f3f0e9;border-radius:4px}pre{padding:16px;overflow:auto}.task{border-left:4px solid #b5436d;padding-left:16px}.question{background:#f7f4ed;padding:16px;border-radius:8px}</style>
+</head>
+<body>
+<h1>Tune one mechanic</h1>
+<p><strong>Mission:</strong> make the base game loop fit your concept.</p>
+<p>This lesson teaches one small skill: tune one variable, form one hypothesis, and test the result.</p>
+<h2>Knowledge</h2>
+<p>The base game has sprint, jump cut, pickups, hazards, and a goal. Movement constants live in <code>scripts/player.gd</code>. Pickup, hazard, and goal assembly lives in <code>scripts/main.gd</code>.</p>
+<h2>Practice</h2>
+<div class="task"><p>Choose one variable. Examples: <code>SPRINT_SPEED</code>, <code>JUMP_VELOCITY</code>, or <code>GRAVITY</code>.</p><p>Write this sentence before you edit: “When I increase or decrease this value, the player decision will change because…”.</p><pre><code>bash scripts/verify.sh</code></pre><p>Play the game. Keep the change only when the feel supports your concept.</p></div>
+<h2>Retrieval check</h2>
+<div class="question"><p>Before you scroll up: what must you write before you edit the variable?</p><details><summary>Answer</summary><p>A hypothesis about how the player decision will change.</p></details></div>
+<h2>Socratic check</h2>
+<div class="question"><p>What can the player do now that was impossible before? If the answer is nothing, the mechanic is decoration.</p></div>
+<h2>Next step</h2>
+<p>Add one mechanic only when it supports the fantasy. A small mechanic that you can verify is better than a large mechanic that you cannot finish.</p>
+</body>
+</html>

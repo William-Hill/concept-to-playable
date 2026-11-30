@@ -14,11 +14,11 @@ body{font-family:ui-serif,Georgia,serif;max-width:760px;margin:48px auto;padding
 <h2>Knowledge</h2>
 <p>Godot can run a project headlessly. A headless smoke test gives fast evidence before visual inspection. It does not replace playing the game.</p>
 <h2>Practice</h2>
-<div class="task"><p>Run:</p><pre><code>bash scripts/verify.sh</code></pre><p>Expected evidence:</p><pre><code>SMOKE player_exists=true camera_exists=true</code></pre></div>
+<div class="task"><p>Run:</p><pre><code>bash scripts/verify.sh</code></pre><p>Expected evidence:</p><pre><code>SMOKE player_exists=true camera_exists=true floor=true moved=true sprinted=true jumped=true collected=true finished=true reset=true</code></pre></div>
 <h2>Retrieval check</h2>
-<div class="question"><p>Before you scroll up: what two things does the smoke test prove?</p><details><summary>Answer</summary><p>The main scene loads, and the player and camera exist.</p></details></div>
+<div class="question"><p>Before you scroll up: what two things does the smoke test prove?</p><details><summary>Answer</summary><p>The main scene loads. The player moves, sprints, jumps, collects sparks, reaches the goal, resets on a hazard, and has a camera.</p></details></div>
 <h2>Next step</h2>
-<p>Open the project with <code>godot --path .</code>. Move with A/D or arrows. Jump with W or Space. Write one sentence about how the movement feels.</p>
+<p>Open the project with <code>godot --path .</code>. Move with A/D or arrows. Sprint with Shift. Jump with W or Space. Write one sentence about how the movement feels.</p>
 <p>Primary source: <a href="https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html">Godot command line tutorial</a>.</p>
 <p>Ask your teacher-agent follow-up questions when the evidence and the game feel disagree.</p>
 </body>

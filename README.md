@@ -1,6 +1,6 @@
 # Concept to Playable: Game Dev with Devin
 
-A clone-ready Godot starter for the RenderATL × Cognition workshop. Attendees design a character, put it in a scene, make it move, and export a browser build.
+A clone-ready Godot starter for the RenderATL × Cognition workshop. Attendees design a character, tune a small moveset, collect sparks, avoid hazards, reach the goal, and export a browser build.
 
 ## Promise
 
@@ -31,7 +31,7 @@ git clone https://github.com/William-Hill/concept-to-playable.git
 godot --path .
 ```
 
-Move with A/D or the arrow keys. Jump with W or Space.
+Move with A/D or the arrow keys. Sprint with Shift. Jump with W or Space. Collect 3 sparks. Avoid red hazards. Reach the gate.
 
 Verify the project without opening the editor:
 
@@ -39,7 +39,7 @@ Verify the project without opening the editor:
 bash scripts/verify.sh
 ```
 
-The verification command loads the main scene headlessly. It checks floor contact, horizontal movement, jump movement, and the camera.
+The verification command loads the main scene headlessly. It checks movement, sprint, jump, pickups, the goal, hazard reset, and the camera.
 
 ## Web export
 
@@ -56,7 +56,7 @@ Open `http://localhost:8000`. The export uses the Web preset in `export_presets.
 
 ### 2D lane
 
-Use a CC0 sprite sheet. Replace the placeholder polygon in `scripts/player.gd`. Record the asset license in `docs/credits.md`.
+Use a CC0 sprite sheet. First edit `character_recipe.json` to shape the placeholder. Then replace the placeholder visual in `scripts/character_factory.gd`. Record the asset license in `docs/credits.md`.
 
 ### 3D lane
 
@@ -89,11 +89,13 @@ For Tripo, use the current official Tripo Studio MCP or CLI documentation. Do no
 1. Write the one-page concept in `docs/concept-template.md`.
 2. Write a small art bible.
 3. Choose 2D or 3D.
-4. Create or select one character asset.
-5. Put the character in the Godot scene.
-6. Verify movement with `bash scripts/verify.sh`.
-7. Export a web build.
-8. Record credits.
+4. Edit `character_recipe.json`.
+5. Create or select one character asset.
+6. Put the character in the Godot scene.
+7. Tune sprint, jump, hazard, pickup, or goal behavior.
+8. Verify the game loop with `bash scripts/verify.sh`.
+9. Export a web build.
+10. Record credits.
 
 ## Intentional gaps
 
@@ -101,7 +103,8 @@ The starter is playable, but it is not finished. The workshop gaps are:
 
 - Character concept and art direction.
 - Real sprite or model replacement.
-- Jump, movement, or game-feel tuning.
+- Sprint, jump, pickup, hazard, or game-feel tuning.
+- One new mechanic that fits the concept.
 - Web export.
 - Credits and license review.
 

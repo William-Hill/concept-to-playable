@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shape the character recipe</title>
+<style>
+body{font-family:ui-serif,Georgia,serif;max-width:760px;margin:48px auto;padding:0 24px;line-height:1.55;color:#1d232a}h1{font-size:2.4rem;line-height:1.1}code,pre{font-family:ui-monospace,SFMono-Regular,monospace;background:#f3f0e9;border-radius:4px}pre{padding:16px;overflow:auto}.task{border-left:4px solid #b5436d;padding-left:16px}.question{background:#f7f4ed;padding:16px;border-radius:8px}</style>
+</head>
+<body>
+<h1>Shape the character recipe</h1>
+<p><strong>Mission:</strong> make the placeholder character belong to your concept before you replace it with final art.</p>
+<p>This lesson teaches one small skill: change the character through a small data file, not through scattered scene edits.</p>
+<h2>Knowledge</h2>
+<p>The file <code>character_recipe.json</code> controls the placeholder colors and proportions. The module <code>scripts/character_factory.gd</code> reads the recipe and builds the primitive visual. This seam lets you test character direction before asset production.</p>
+<h2>Practice</h2>
+<div class="task"><p>Open <code>character_recipe.json</code>. Change one color and one proportion. Do not copy another game character.</p><pre><code>bash scripts/verify.sh</code></pre><p>Open the project and inspect the character. Write one sentence: does the shape match your art bible?</p></div>
+<h2>Retrieval check</h2>
+<div class="question"><p>Before you scroll up: which file controls the recipe, and which module builds the visual?</p><details><summary>Answer</summary><p><code>character_recipe.json</code> controls the recipe. <code>scripts/character_factory.gd</code> builds the visual.</p></details></div>
+<h2>Socratic check</h2>
+<div class="question"><p>What does the silhouette say before color? If the answer is nothing, change the proportions before you add detail.</p></div>
+<h2>Next step</h2>
+<p>Choose the asset lane. Use a licensed sprite, or keep the primitive visual as the final style. Record the decision in <code>docs/credits.md</code>.</p>
+</body>
+</html>

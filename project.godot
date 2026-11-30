@@ -38,3 +38,8 @@ jump={
 , Object(InputEventKey,"physical_keycode":87)
 ]
 }
+sprint={
+"deadzone": 0.3,
+"events": [Object(InputEventKey,"keycode":4194325)
+]
+}

@@ -19,17 +19,20 @@ In 90 minutes, each attendee designs a character, puts it in a scene, and makes 
 |---|---|---|
 | 0:00 | Promise and finished example | Shared target |
 | 0:10 | Lab 1: concept | `docs/concept-template.md` |
-| 0:25 | Lab 2: character | 2D sprite or 3D model |
-| 0:55 | Lab 3: movement | Character in the scene |
-| 1:20 | Web export | Browser build |
+| 0:25 | Lab 2: character recipe | Edited `character_recipe.json` |
+| 0:45 | Lab 3: asset replacement | 2D sprite or 3D model |
+| 0:65 | Lab 4: mechanic tuning | One tuned or new mechanic |
+| 0:80 | Web export | Browser build |
 
 ## Socratic prompts
 
 1. What is the one action the player must repeat?
 2. What can you cut without losing the fantasy?
 3. Does the asset match the art bible?
-4. What evidence proves the character is playable?
-5. Which license terms follow this asset?
+4. Does sprint change the decision the player makes?
+5. Does the hazard create a fair failure?
+6. What evidence proves the character is playable?
+7. Which license terms follow this asset?
 
 ## Hackathon deliverables
 
@@ -38,4 +41,4 @@ In 90 minutes, each attendee designs a character, puts it in a scene, and makes 
 3. Credits list.
 4. Short demo.
 
-Judging: fun 30, art matches the art bible 25, use of Devin 25, demo 20.
+Judging: fun 30, art matches the art bible 25, mechanic fits the concept 20, use of Devin 15, demo 10.

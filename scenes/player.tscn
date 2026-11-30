@@ -9,13 +9,9 @@ height = 126.0
 [node name="Player" type="CharacterBody2D"]
 script = ExtResource("1")
 
-[node name="VisualRoot" type="Polygon2D" parent="."]
-color = Color(0.95, 0.28, 0.55, 1)
-polygon = PackedVector2Array(-24, 0, -18, -92, 0, -126, 18, -92, 24, 0)
+[node name="VisualRoot" type="Node2D" parent="."]
 
-[node name="FacingMarker" type="Polygon2D" parent="."]
-color = Color(1, 0.72, 0.28, 1)
-polygon = PackedVector2Array(8, -104, 30, -96, 8, -88)
+[node name="FacingMarker" type="Node2D" parent="."]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(0, -63)
