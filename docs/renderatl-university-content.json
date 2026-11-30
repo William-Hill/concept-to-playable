@@ -1,0 +1,134 @@
+{
+  "workshop": {
+    "id": "concept-to-playable-game-dev-with-devin",
+    "part": 5,
+    "title": "Concept to Playable: Game Dev with Devin",
+    "shortTitle": "Concept to Playable",
+    "status": "planned",
+    "audience": "Designers, artists, and engineers",
+    "level": "All levels",
+    "dateLabel": "Planned",
+    "lumaUrl": "",
+    "prepNote": "Install Godot 4.x, Blender, Node.js, uv, and local Devin.",
+    "recordingNote": "Not recorded",
+    "repoNote": "Start here. Clone the repo and run the Godot smoke test.",
+    "projectId": "concept-to-playable-starter",
+    "promise": "In 90 minutes, design a character, put it in a scene, and make it move in a browser game.",
+    "summary": "A game-development workshop that teaches local agent workflows, MCP tools, asset licensing, and web export.",
+    "prerequisites": [
+      "Godot 4.x",
+      "Blender",
+      "Node.js 20 or newer",
+      "uv",
+      "Local Devin Desktop or CLI"
+    ],
+    "objectives": [
+      "Write a small game concept",
+      "Create or select one license-safe character asset",
+      "Use local MCP tools",
+      "Integrate the character in Godot",
+      "Verify movement and export for the browser"
+    ],
+    "exercise": {
+      "title": "One character in one scene",
+      "flow": [
+        "Write the concept",
+        "Choose 2D or 3D",
+        "Create or select the character",
+        "Record the license",
+        "Integrate the character",
+        "Verify movement",
+        "Export a web build"
+      ]
+    },
+    "studentChecklist": {
+      "before": [
+        "Install Godot 4.x",
+        "Install Blender",
+        "Install Node.js",
+        "Install uv"
+      ],
+      "during": [
+        "Write the concept",
+        "Check asset licenses",
+        "Run the smoke test"
+      ],
+      "after": [
+        "Finish the web build",
+        "Publish credits",
+        "Demo the game"
+      ]
+    },
+    "instructorNotes": [
+      "Use local Devin for Blender and Godot MCP work.",
+      "Do not skip license review.",
+      "Keep the first playable slice small."
+    ],
+    "leadershipNotes": [
+      "This workshop depends on local desktop tools.",
+      "The Godot path passes a headless smoke test. GitHub publication is pending."
+    ],
+    "nextSteps": [
+      "Publish the repository",
+      "Confirm current MCP tool versions",
+      "Test web export on the event machines"
+    ],
+    "materials": [
+      "concept-workshop-plan",
+      "concept-asset-pipeline",
+      "concept-devin-workflows"
+    ]
+  },
+  "project": {
+    "id": "concept-to-playable-starter",
+    "title": "Concept to Playable starter",
+    "status": "planned",
+    "repoUrl": "",
+    "starterBranch": "workshop-starter",
+    "instructorBranch": "instructor-demo",
+    "solutionBranch": "workshop-solution",
+    "referenceBranch": "reference",
+    "setupCommand": "bash scripts/verify.sh",
+    "testCommand": "bash scripts/verify.sh",
+    "workshopFit": [
+      "concept-to-playable-game-dev-with-devin"
+    ],
+    "featureFocus": "Local MCP game development and web export",
+    "repoReadiness": "Godot 4.7 headless smoke test passes. GitHub publication is pending.",
+    "submissionSupport": "Web build, concept document, and credits list",
+    "definitionOfDone": "Attendee shows a moving license-safe character in a browser build.",
+    "missingInfo": [
+      "Public GitHub repo URL",
+      "Web export test on clean machine"
+    ]
+  },
+  "materials": [
+    {
+      "id": "concept-workshop-plan",
+      "title": "Concept to Playable workshop plan",
+      "type": "plan",
+      "visibility": "attendee",
+      "path": "docs/workshop-plan.md",
+      "relatedWorkshop": "concept-to-playable-game-dev-with-devin",
+      "status": "draft"
+    },
+    {
+      "id": "concept-asset-pipeline",
+      "title": "Asset pipeline",
+      "type": "blueprint",
+      "visibility": "attendee",
+      "path": "docs/asset-pipeline.md",
+      "relatedWorkshop": "concept-to-playable-game-dev-with-devin",
+      "status": "draft"
+    },
+    {
+      "id": "concept-devin-workflows",
+      "title": "Current Devin workflows",
+      "type": "reference",
+      "visibility": "attendee",
+      "path": "docs/devin-workflows.md",
+      "relatedWorkshop": "concept-to-playable-game-dev-with-devin",
+      "status": "draft"
+    }
+  ]
+}

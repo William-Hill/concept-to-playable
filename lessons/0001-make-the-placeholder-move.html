@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make the placeholder move</title>
+<style>
+body{font-family:ui-serif,Georgia,serif;max-width:760px;margin:48px auto;padding:0 24px;line-height:1.55;color:#1d232a}h1{font-size:2.4rem;line-height:1.1}code,pre{font-family:ui-monospace,SFMono-Regular,monospace;background:#f3f0e9;border-radius:4px}pre{padding:16px;overflow:auto}.task{border-left:4px solid #b5436d;padding-left:16px}.question{background:#f7f4ed;padding:16px;border-radius:8px}</style>
+</head>
+<body>
+<h1>Make the placeholder move</h1>
+<p><strong>Mission:</strong> go from a game concept to a playable browser build.</p>
+<p>This lesson teaches one small skill: verify that the starter Godot scene loads and that the placeholder player exists.</p>
+<h2>Knowledge</h2>
+<p>Godot can run a project headlessly. A headless smoke test gives fast evidence before visual inspection. It does not replace playing the game.</p>
+<h2>Practice</h2>
+<div class="task"><p>Run:</p><pre><code>bash scripts/verify.sh</code></pre><p>Expected evidence:</p><pre><code>SMOKE player_exists=true camera_exists=true</code></pre></div>
+<h2>Retrieval check</h2>
+<div class="question"><p>Before you scroll up: what two things does the smoke test prove?</p><details><summary>Answer</summary><p>The main scene loads, and the player and camera exist.</p></details></div>
+<h2>Next step</h2>
+<p>Open the project with <code>godot --path .</code>. Move with A/D or arrows. Jump with W or Space. Write one sentence about how the movement feels.</p>
+<p>Primary source: <a href="https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html">Godot command line tutorial</a>.</p>
+<p>Ask your teacher-agent follow-up questions when the evidence and the game feel disagree.</p>
+</body>
+</html>

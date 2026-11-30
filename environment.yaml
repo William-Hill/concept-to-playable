@@ -1,0 +1,17 @@
+initialize:
+  - run: |
+      command -v godot
+      command -v node
+maintenance:
+  - run: |
+      bash scripts/verify.sh
+knowledge:
+  - name: verify
+    contents: |
+      bash scripts/verify.sh
+  - name: run
+    contents: |
+      godot --path .
+  - name: mcp-note
+    contents: |
+      Blender, Godot, and MCP servers run locally. Use local Devin Desktop or CLI for those tasks.
