@@ -11,6 +11,7 @@ initialize:
       mv /tmp/Godot_v4.7-stable_linux.x86_64 "$HOME/.local/bin/godot"
       chmod +x "$HOME/.local/bin/godot"
       rm /tmp/godot.zip
+      echo 'export PATH="$HOME/.local/bin:$PATH"' >> "$ENVRC"
 
 maintenance:
   - name: Verify the Godot project
