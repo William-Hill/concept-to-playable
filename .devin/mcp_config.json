@@ -2,14 +2,11 @@
   "mcpServers": {
     "godot": {
       "command": "npx",
-      "args": ["-y", "@coding-solo/godot-mcp"],
-      "env": {
-        "GODOT_PATH": "godot"
-      }
+      "args": ["-y", "@coding-solo/godot-mcp@0.1.1"]
     },
     "blender": {
       "command": "uvx",
-      "args": ["mcp-for-blender"]
+      "args": ["mcp-for-blender==2.4.0"]
     }
   }
 }

@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Export and check the browser build</title><style>body{font-family:ui-serif,Georgia,serif;max-width:760px;margin:48px auto;padding:0 24px;line-height:1.55;color:#1d232a}code,pre{font-family:ui-monospace,SFMono-Regular,monospace;background:#f3f0e9;border-radius:4px}pre{padding:16px;overflow:auto}.task{border-left:4px solid #326a8c;padding-left:16px}.question{background:#f7f4ed;padding:16px;border-radius:8px}</style></head><body>
+<h1>Export and check the browser build</h1>
+<p><strong>Mission:</strong> prove that the game runs outside the editor.</p>
+<h2>Knowledge</h2><p>A Godot editor run is not browser evidence. A Web export can fail because of templates, file access, input, rendering, or browser security rules.</p>
+<h2>Practice</h2><div class="task"><p>Write one prediction about what can fail. Then run:</p><pre><code>bash scripts/export-web.sh
+bash scripts/serve-web.sh</code></pre><p>Open the page. Record evidence for movement and jump.</p></div>
+<h2>Retrieval check</h2><div class="question"><p>Why does the editor run not prove the browser build?</p><details><summary>Answer</summary><p>The export changes the runtime, files, rendering path, and security context.</p></details></div>
+<h2>Transfer</h2><p>Change one movement constant. Export again. Compare the before and after feel in the browser.</p>
+</body></html>

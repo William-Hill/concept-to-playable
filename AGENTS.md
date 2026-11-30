@@ -22,7 +22,7 @@ This is a game workshop starter. Help the attendee make one small playable slice
 
 ## Devin workflow
 
-Use local Devin for Blender and Godot MCP work. Devin Cloud cannot reach applications that run only on the attendee laptop.
+Use local Devin for Blender and Godot MCP work. You can also use Devin Cloud with Local Hands after explicit approval.
 
 ## Module design
 

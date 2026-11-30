@@ -17,10 +17,36 @@ func _ready() -> void:
 	_build_camera(player)
 	_build_hud()
 	if "--smoke-test" in OS.get_cmdline_user_args():
-		await get_tree().process_frame
-		await get_tree().process_frame
-		print("SMOKE player_exists=", player != null, " camera_exists=", player.get_node_or_null("Camera2D") != null)
-		get_tree().quit()
+		await _run_smoke_test()
+
+
+func _run_smoke_test() -> void:
+	for index in range(30):
+		await get_tree().physics_frame
+	var start_x := player.global_position.x
+	Input.action_press("move_right")
+	for index in range(30):
+		await get_tree().physics_frame
+	Input.action_release("move_right")
+	var moved := player.global_position.x > start_x + 20.0
+
+	var floor_before_jump := player.is_on_floor()
+	var start_y := player.global_position.y
+	Input.action_press("jump")
+	await get_tree().physics_frame
+	Input.action_release("jump")
+	for index in range(6):
+		await get_tree().physics_frame
+	var jumped := player.global_position.y < start_y - 5.0
+
+	print(
+		"SMOKE player_exists=", player != null,
+		" camera_exists=", player.get_node_or_null("Camera2D") != null,
+		" floor=", floor_before_jump,
+		" moved=", moved,
+		" jumped=", jumped
+	)
+	get_tree().quit()
 
 
 func _build_background() -> void:
@@ -69,7 +95,7 @@ func _add_block(center: Vector2, size: Vector2, color: Color) -> void:
 
 
 func _build_player() -> CharacterBody2D:
-	var instance: CharacterBody2D = preload("res://scripts/player.gd").new()
+	var instance: CharacterBody2D = preload("res://scenes/player.tscn").instantiate()
 	instance.name = "Player"
 	instance.position = Vector2(240.0, GROUND_Y - 8.0)
 	add_child(instance)

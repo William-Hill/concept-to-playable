@@ -5,3 +5,5 @@ export.cfg
 export_presets.cfg.user
 builds/
 .DS_Store
+.devin/mcp_config.local.json
+.devin/config.local.json

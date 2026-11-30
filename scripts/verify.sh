@@ -1,9 +1,17 @@
 #!/usr/bin/env bash
 set -euo pipefail
-OUTPUT="$(godot --headless --path . --quit-after 3 -- --smoke-test 2>&1)"
+set +e
+OUTPUT="$(godot --headless --path . --quit-after 180 -- --smoke-test 2>&1)"
+CODE=$?
+set -e
 printf '%s\n' "$OUTPUT"
-if [[ "$OUTPUT" != *"SMOKE player_exists=true camera_exists=true"* ]]; then
-  echo "Smoke test did not report the expected player and camera." >&2
+if [[ $CODE -ne 0 ]]; then
+  echo "Godot exited with code $CODE." >&2
+  exit "$CODE"
+fi
+EXPECTED="SMOKE player_exists=true camera_exists=true floor=true moved=true jumped=true"
+if [[ "$OUTPUT" != *"$EXPECTED"* ]]; then
+  echo "Smoke test did not prove player existence, floor contact, movement, and jump." >&2
   exit 1
 fi
 if [[ "$OUTPUT" == *"SCRIPT ERROR"* || "$OUTPUT" == *"ERROR:"* ]]; then

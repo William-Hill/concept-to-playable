@@ -9,14 +9,15 @@
 5. Verify movement headlessly.
 6. Inspect the game visually.
 
-## 3D main path
+## 3D advanced lane
 
 1. Write a character prompt from the concept and art bible.
 2. Generate the model with Tripo or another approved tool.
 3. Rig the model.
-4. Export a Godot-compatible file.
-5. Record tool, license, and attribution in `docs/credits.md`.
-6. Inspect scale, materials, animation, and camera framing in Godot.
+4. Export a GLB file.
+5. Build a SubViewport or render-to-sprite adapter for this 2D project.
+6. Record tool, license, attribution, input provenance, and redistribution permission in `docs/credits.md`.
+7. Inspect scale, materials, animation, and camera framing in Godot.
 
 ## MCP tools
 

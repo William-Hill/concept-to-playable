@@ -10,7 +10,7 @@ In 90 minutes, you will design a character, put it in a scene, and make it move 
 
 Install these tools before the workshop:
 
-1. Godot 4.x.
+1. Godot 4.7.x.
 2. Blender for the optional 3D lane.
 3. Node.js 20 or newer.
 4. `uv` for Python tools.
@@ -32,7 +32,18 @@ Verify the project without opening the editor:
 bash scripts/verify.sh
 ```
 
-The verification command loads the main scene headlessly and checks the player and camera.
+The verification command loads the main scene headlessly. It checks floor contact, horizontal movement, jump movement, and the camera.
+
+## Web export
+
+Run:
+
+```sh
+bash scripts/export-web.sh
+bash scripts/serve-web.sh
+```
+
+Open `http://localhost:8000`. The export uses the Web preset in `export_presets.cfg`. Install Godot export templates when Godot asks for them.
 
 ## Workshop lanes
 
@@ -42,7 +53,7 @@ Use a CC0 sprite sheet. Replace the placeholder polygon in `scripts/player.gd`. 
 
 ### 3D lane
 
-Use Tripo or another approved generator for the model. Rig it, export a Godot-compatible file, and place it in the scene. Record credits and license terms.
+The 3D lane is an advanced facilitator lane. The starter game is 2D. A 3D model needs a SubViewport or render-to-sprite adapter before it can enter this scene. Do not choose this lane without Godot 3D experience.
 
 ## MCP setup
 
@@ -51,9 +62,11 @@ The repo includes `.devin/mcp_config.json` with Godot and Blender server entries
 Manual setup commands:
 
 ```sh
-devin mcp add -s project godot -- npx -y @coding-solo/godot-mcp
-devin mcp add -s project blender -- uvx mcp-for-blender
+devin mcp add -s project godot -- npx -y @coding-solo/godot-mcp@0.1.1
+devin mcp add -s project blender -- uvx mcp-for-blender==2.4.0
 ```
+
+Blender also needs its MCP add-on and a running Blender instance. Run `uvx mcp-for-blender setup` or read the current MCP for Blender documentation.
 
 For Tripo, use the current official Tripo Studio MCP or CLI documentation. Do not put API keys in `.devin/mcp_config.json`. Put local secrets in `.env` or Devin secrets.
 

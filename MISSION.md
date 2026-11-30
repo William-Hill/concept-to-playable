@@ -8,4 +8,4 @@ Success evidence:
 2. The learner chooses 2D or 3D.
 3. The learner records the asset license.
 4. The learner verifies movement.
-5. The learner exports or demonstrates the game.
+5. The learner exports the game and runs it in a browser.
